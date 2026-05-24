@@ -1,0 +1,6 @@
+{
+  "name": "ZArchiver Lite",
+  "description": "A modern, highly functional material file archive manager with zip compression, extraction, and local storage analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
